@@ -2,7 +2,7 @@
 
 ![Codex Lighthouse](docs/screenshots/banner.png)
 
-# Codex Lighthouse
+# A local Windows reader for Codex conversations with collapsible answers, search, offline LaTeX and context usage indicators.
 
 **Read a long Codex thread as a list of questions.** Open the answers that explain a decision, compare two turns, or jump back to the latest locally recorded thread. Lighthouse reads local conversation files and brings project structure, branches and context indicators into one window.
 
