@@ -1,0 +1,11 @@
+Codex Lighthouse · Codex 灯塔 1.0.0
+非官方社区工具，适用于有本地 Codex 记录的 Windows x64 用户。
+便携版请先解压整个目录，然后打开 Codex Lighthouse.exe。安装版从开始菜单打开。
+点提问展开回答，点星标收藏，Ctrl+F 搜索，F5 刷新。公式双击放大，图片单击查看。
+想要浮标可运行“启用悬浮按钮”，再切回 Codex。使用“关闭悬浮按钮”退出。
+“登录时启动悬浮按钮”仅在主动选择后生效。更新或卸载前先取消登录启动并退出浮标和阅读器。
+收藏和外观保存在 %LOCALAPPDATA%CodexLighthouse。请勿公开这些文件。
+不自动加载网络图片。只打开可信的本地记录和图片。此工具不会改变模型上下文。
+若提示缺少 Microsoft Visual C++ v14 x64 运行库，请从微软下载并安装后再打开灯塔。
+https://aka.ms/vs/17/release/vc_redist.x64.exe
+源代码与第三方授权见发行页同版本源码、sources.zip 和 THIRD_PARTY_NOTICES.md。

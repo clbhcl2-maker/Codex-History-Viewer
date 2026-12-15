@@ -1,0 +1,66 @@
+{
+  "PyQt5-5.15.11-cp38-abi3-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/56/d5/68eb9f3d19ce65df01b6c7b7a577ad3bbc9ab3a5dd3491a4756e71838ec9/PyQt5-5.15.11-cp38-abi3-win_amd64.whl",
+    "bdde598a3bb95022131a5c9ea62e0a96bd6fb28932cc1619fd7ba211531b7517"
+  ],
+  "PyQt5-5.15.11.tar.gz": [
+    "https://files.pythonhosted.org/packages/0e/07/c9ed0bd428df6f87183fca565a79fee19fa7c88c7f00a7f011ab4379e77a/PyQt5-5.15.11.tar.gz",
+    "fda45743ebb4a27b4b1a51c6d8ef455c4c1b5d610c90d2934c7802b5c1557c52"
+  ],
+  "PyQt5_Qt5-5.15.2-py3-none-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/37/97/5d3b222b924fa2ed4c2488925155cd0b03fd5d09ee1cfcf7c553c11c9f66/PyQt5_Qt5-5.15.2-py3-none-win_amd64.whl",
+    "750b78e4dba6bdf1607febedc08738e318ea09e9b10aea9ff0d73073f11f6962"
+  ],
+  "markdown_it_py-4.3.0-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl",
+    "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa"
+  ],
+  "mathjax-full-3.2.2.tgz": [
+    "https://registry.npmjs.org/mathjax-full/-/mathjax-full-3.2.2.tgz",
+    "d8f080d2e4bdfb75284aac34d5eff155002eca47798b1d4e4bde31453e653f87"
+  ],
+  "mdurl-0.1.2-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl",
+    "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+  ],
+  "node-v24.24.0-win-x64.zip": [
+    "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+    "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc"
+  ],
+  "pillow-13.0.0-cp313-cp313-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl",
+    "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42"
+  ],
+  "pyqt5_sip-12.20.1-cp313-cp313-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/b6/e9/3fba752019e4068be2cb4c4d7614f95c5a4c11148b1f8800c259b5cf39c2/pyqt5_sip-12.20.1-cp313-cp313-win_amd64.whl",
+    "fe8129359f904934bc1be1ef0be29bae96bb35bfc57fa6bb28b71f0cb918e47f"
+  ],
+  "pyqt5_sip-12.20.1.tar.gz": [
+    "https://files.pythonhosted.org/packages/e0/5d/778b6bb5d65c32e40ab8bd2b40e218108a31e323c5e8c026895da7833444/pyqt5_sip-12.20.1.tar.gz",
+    "b94f0c7cf8f6335adb90aab1981756c94e1250854dbcc209271ba8c058c4ddbb"
+  ],
+  "python-3.13.17-embed-amd64.zip": [
+    "https://www.python.org/ftp/python/3.13.17/python-3.13.17-embed-amd64.zip",
+    "9e35319bffedab8b36ad44d8f377cb4f1733bcec257a0b6d04d94f01486ddb38"
+  ],
+  "qtbase-everywhere-src-5.15.2.tar.xz": [
+    "https://download.qt.io/archive/qt/5.15/5.15.2/submodules/qtbase-everywhere-src-5.15.2.tar.xz",
+    "909fad2591ee367993a75d7e2ea50ad4db332f05e1c38dd7a5a274e156a4e0f8"
+  ],
+  "qtsvg-everywhere-src-5.15.2.tar.xz": [
+    "https://download.qt.io/archive/qt/5.15/5.15.2/submodules/qtsvg-everywhere-src-5.15.2.tar.xz",
+    "8bc3c2c1bc2671e9c67d4205589a8309b57903721ad14c60ea21a5d06acb585e"
+  ],
+  "wixsharp.wix.bin.3.14.1.nupkg": [
+    "https://api.nuget.org/v3-flatcontainer/wixsharp.wix.bin/3.14.1/wixsharp.wix.bin.3.14.1.nupkg",
+    "e1864fca96756322eaa1d8ac64bb9ec2ca83adcd25b2da08126cab8ad9c681f2"
+  ],
+  "zstandard-0.26.0-cp313-cp313-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/54/b8/28fe13779bc242a9b34a3014eb46c4d5ff475ca2c68dcf9e1959f4b60693/zstandard-0.26.0-cp313-cp313-win_amd64.whl",
+    "48e60b83d172f2f47223d906937d8a82e59c03cee79edea749e2cd90cb679f9d"
+  ],
+  "zstandard-0.26.0.tar.gz": [
+    "https://files.pythonhosted.org/packages/a9/ba/74dc874b4da1f85dd007ab39aa8e3d740638c7f23b771241b91dc55fbff9/zstandard-0.26.0.tar.gz",
+    "f8512a3ab00919f3a0352a02478b342bf33f6e71909a07e68a30a87b16c96471"
+  ]
+}
