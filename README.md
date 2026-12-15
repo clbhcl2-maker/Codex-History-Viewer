@@ -2,7 +2,7 @@
 
 ![Codex Lighthouse · Codex 灯塔](docs/screenshots/banner.png)
 
-# Codex 灯塔
+# Codex 长对话折叠回顾与上下文监控工具
 
 **把长对话收成一串问题。** 沿着提问找到当时做决定的那一轮，再展开读答案。灯塔从本机读取 Codex 记录，保留项目和分支的组织方式，也把上下文用量放在了每条对话旁边。
 
