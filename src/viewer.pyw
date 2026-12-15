@@ -886,7 +886,7 @@ class Reader(HarborWindow):
             else:self.opened.discard(card.turn.key)
             card.update_view()
 
-APP_ICON = HERE.parent/'assets'/'lighthouse.ico'
+APP_ICON = HERE.parent / 'assets' / 'logo.png'
 
 def main():
     # Give the Qt window its own taskbar identity before creating any HWND.
