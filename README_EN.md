@@ -2,11 +2,13 @@
 
 ![Codex Lighthouse](docs/screenshots/banner.png)
 
-# A local Windows reader for Codex conversations with collapsible answers, search, offline LaTeX and context usage indicators.
+# Codex Lighthouse
+
+**A local Codex reader for Windows with collapsible answers and context usage indicators.**
 
 **Read a long Codex thread as a list of questions.** Open the answers that explain a decision, compare two turns, or jump back to the latest locally recorded thread. Lighthouse reads local conversation files and brings project structure, branches and context indicators into one window.
 
-[Setup](#get-started) · [Reading](#reading-a-thread) · [Privacy](#local-data) · [Development](#build-and-test)
+[**Windows releases**](https://github.com/clbhcl2-maker/Codex-History-Viewer/releases) · [Setup](#get-started) · [Reading](#reading-a-thread) · [Privacy](#local-data) · [Development](#build-and-test)
 
 ![Actual reader with a fictional probability notebook](docs/screenshots/reader.png)
 

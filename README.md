@@ -2,11 +2,13 @@
 
 ![Codex Lighthouse · Codex 灯塔](docs/screenshots/banner.png)
 
-# Codex 长对话折叠回顾与上下文监控工具
+# Codex Lighthouse · Codex 灯塔
+
+**在 Windows 上折叠长回答、回顾 Codex 对话，查看每条对话的上下文用量。**
 
 **把长对话收成一串问题。** 沿着提问找到当时做决定的那一轮，再展开读答案。灯塔从本机读取 Codex 记录，保留项目和分支的组织方式，也把上下文用量放在了每条对话旁边。
 
-[下载与安装](docs/installation.md) · [图解使用](docs/usage.md) · [数据与隐私](docs/privacy.md) · [从源码构建](docs/architecture.md)
+[**Windows 版本下载**](https://github.com/clbhcl2-maker/Codex-History-Viewer/releases) · [下载与安装](docs/installation.md) · [图解使用](docs/usage.md) · [数据与隐私](docs/privacy.md) · [从源码构建](docs/architecture.md)
 
 ![真实阅读器，左边按项目排列，右边展开了第一轮概率练习](docs/screenshots/reader.png)
 
